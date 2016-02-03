@@ -1,18 +1,18 @@
 > OM!
 
-* [Ganesha]
-* [Saraswathi]
-* [Subrahmanya]
-* [Shiva]
-* [Kala Bhairava]
-* [Parvathi]
-* [Lakshmi]
-* [Durga]
-* [Hanuman]
-* [Sree Rama]
-* [Surya]
-* [Narsimha]
-* [Krishna]
-* [Sai Baba]
-* [Sree Venkateswara]
-* [Navagrahas]
+* [Ganesha]()
+* [Saraswathi]()
+* [Subrahmanya]()
+* [Shiva]()
+* [Kala Bhairava]()
+* [Parvathi]()
+* [Lakshmi]()
+* [Durga]()
+* [Hanuman]()
+* [Sree Rama]()
+* [Surya]()
+* [Narsimha]()
+* [Krishna]()
+* [Sai Baba]()
+* [Sree Venkateswara]()
+* [Navagrahas]()
