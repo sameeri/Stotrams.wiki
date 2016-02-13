@@ -23,4 +23,30 @@ Bhukti-Mukti-Daayakam Prashasta-Caaru-Vigraham
 Bhakta-Vatsalam Sthitam Samasta-Loka-Vigraham |
 Vi-Nikvannan-Manojnya-Hema-Kingkinnii-Lasat-Kattim
 Kaashikaa-Pura-Adhinaatha-Kaalabhairavam Bhaje ||4||
+
+Dharma-Setu-Paalakam Tvadharma-Maarga-Naashakam
+Karma-Paasha-Mocakam Su-Sharma-Daayakam Vibhum |
+Svarnna-Varnna-Shessa-Paasha-Shobhitaangga-Mannddalam
+Kaashikaa-Pura-Adhinaatha-Kaalabhairavam Bhaje ||5||
+
+Ratna-Paadukaa-Prabhaabhi-Raama-Paada-Yugmakam
+Nityam-Advitiiyam-Isstta-Daivatam Niramjanam |
+Mrtyu-Darpa-Naashanam Karaala-Damssttra-Mokssannam
+Kaashikaa-Pura-Adhinaatha-Kaalabhairavam Bhaje ||6||
+
+Atttta-Haasa-Bhinna-Padmaja-Anndda-Kosha-Samtatim
+Drsstti-Paata-Nasstta-Paapa-Jaalam-Ugra-Shaasanam |
+Asstta-Siddhi-Daayakam Kapaala-Maalikaa-Dharam
+Kaashikaa-Pura-Adhinaatha-Kaalabhairavam Bhaje ||7||
+
+Bhuuta-Samgha-Naayakam Vishaala-Kiirti-Daayakam
+Kaashi-Vaasa-Loka-Punnya-Paapa-Shodhakam Vibhum |
+Niiti-Maarga-Kovidam Puraatanam Jagatpatim
+Kaashikaapuraadhinaathakaalabhairavam Bhaje ||8||
+
+Kaalabhairavaassttakam Patthamti Ye Manoharam
+Jnyaana-Mukti-Saadhanam Vicitra-Punnya-Vardhanam |
+Shoka-Moha-Dainya-Lobha-Kopa-Taapa-Naashanam
+Prayaanti Kaalabhairava-Amghri-Sannidhim Naraa Dhruvam ||9||
+
 ```
